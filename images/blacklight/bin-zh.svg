@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="238" viewBox="0 0 600 238" role="img" lang="zh" style="font-family:Arial,Microsoft YaHei,PingFang SC,sans-serif">
+<title>101 ms 的两个舍入区间</title>
+<rect x="0" y="0" width="600" height="238" fill="#f7fafb" opacity="1"/>
+<text x="14" y="23" text-anchor="start" font-size="16" font-weight="700" fill="#142d40">101 ms</text>
+<text x="586" y="23" text-anchor="end" font-size="14" font-weight="600" fill="#476275">步长 0.2 nA</text>
+<rect x="25" y="132" width="274" height="50" fill="#d9eeec" opacity="1"/>
+<text x="14" y="53" text-anchor="start" font-size="14" font-weight="600" fill="#006e79">模拟输入</text>
+<text x="14" y="76" text-anchor="start" font-size="20" font-weight="700" fill="#006e79">99.694472</text>
+<path d="M32 83L32 91L292.4 119" fill="none" stroke="#006e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="157" y="164" text-anchor="middle" font-size="19" font-weight="700" fill="#006e79">99.6</text>
+<circle cx="292.4" cy="119" r="2.8" fill="#006e79" stroke="#006e79" stroke-width="1.2"/>
+<rect x="301" y="132" width="274" height="50" fill="#f9e4dc" opacity="1"/>
+<text x="586" y="53" text-anchor="end" font-size="14" font-weight="600" fill="#b74522">模型预测</text>
+<text x="586" y="76" text-anchor="end" font-size="20" font-weight="700" fill="#b74522">99.702207</text>
+<path d="M568 83L568 91L303.03 119" fill="none" stroke="#b74522" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="443" y="164" text-anchor="middle" font-size="19" font-weight="700" fill="#b74522">99.8</text>
+<circle cx="303.03" cy="119" r="2.8" fill="#b74522" stroke="#b74522" stroke-width="1.2"/>
+<path d="M300 84L300 186" fill="none" stroke="#142d40" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" opacity="1"/>
+<text x="25" y="202" text-anchor="middle" font-size="14" font-weight="400" fill="#476275">99.5</text>
+<text x="300" y="202" text-anchor="middle" font-size="14" font-weight="400" fill="#476275">99.7</text>
+<text x="575" y="202" text-anchor="middle" font-size="14" font-weight="400" fill="#476275">99.9</text>
+<text x="300" y="229" text-anchor="middle" font-size="14" font-weight="400" fill="#142d40">舍入分界 (nA)</text>
+</svg>
